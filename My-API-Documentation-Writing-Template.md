@@ -33,8 +33,10 @@ Endpoint for this operation:
 
 ``` {{baseUrl}}/v1/balance
 ```
+#### R
 The response will return the standard code.
 Response Code `200: Ok`
+
 ```
 {
     "object": "balance",
