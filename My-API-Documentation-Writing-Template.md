@@ -33,7 +33,7 @@ Endpoint for this operation:
 
 ``` {{baseUrl}}/v1/balance
 ```
-#### R
+#### Responses
 The response will return the standard code.
 Response Code `200: Ok`
 
@@ -61,6 +61,12 @@ Response Code `200: Ok`
     ]
 }
 ```
+### Parameters
+
+`parameter1`: show them when to use it and the type. For example
+- type: optional/mandotary
+- predefined value
+
 
 
 
